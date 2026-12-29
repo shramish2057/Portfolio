@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shramishkafle.com.np/sitemap.xml
